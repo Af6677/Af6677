@@ -16,11 +16,10 @@ I turn data into useful tools. Below are the systems I have built: machine learn
 
 ## 👋 About Me
 
-- 🎓 Final-year student in Intelligent Systems Engineering, Dean's List every semester
-- 🤖 Interested in data analytics, machine learning and AI-powered tools
-- 💻 Built web systems during my IT internship at Universiti Sultan Zainal Abidin (UniSZA)
-- 🌱 Currently learning: agentic AI, generative AI and cloud tools
-- 📅 Available for industrial training: **15 March – 18 June 2027**
+- Final-year student in Intelligent Systems Engineering
+- Interested in data analytics, machine learning and AI-powered tools
+- Currently learning: agentic AI, generative AI and cloud tools
+- Available for industrial training: **15 March – 18 June 2027**
 
 ---
 
