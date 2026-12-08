@@ -9,8 +9,6 @@ I turn data into useful tools. Below are the systems I have built: machine learn
 <a href="https://linkedin.com/in/afiq-fakhri-bin-yusoff-739544312"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:afiqfakhri20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Location-Malaysia-4B5563?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CGPA-3.85-16A34A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hackathon-2026-EA580C?style=for-the-badge" />
 
 </div>
 
@@ -61,14 +59,6 @@ I turn data into useful tools. Below are the systems I have built: machine learn
 | Project | What it does | Built with |
 |---|---|---|
 | **e-Klinik Panel (UniSZA)** | Panel clinic system for UniSZA staff. Sole developer of the user interface: registration, records, payments, invoices and receipts. | Vue.js, Quasar |
-
----
-
-## 📜 Certifications
-
-- Understanding Agentic AI · Digital Workforce Services Plc · 2026
-- Career Essentials in GitHub Professional Certificate · GitHub · 2025
-- Career Essentials in Generative AI · Microsoft & LinkedIn · 2025
 
 ---
 
