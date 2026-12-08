@@ -111,11 +111,6 @@ I build machine learning models, analyse data and develop web applications that 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAf6677&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=2563eb" />
-<img src="https://img.shields.io/github/followers/Af6677?label=Followers&style=for-the-badge&color=334155" />
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=Af6677&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
