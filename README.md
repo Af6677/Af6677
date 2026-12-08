@@ -74,9 +74,6 @@ I turn data into useful tools. Below are the systems I have built: machine learn
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Af6677&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Af6677&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=90&section=footer" width="100%" />
 
 </div>
