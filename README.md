@@ -1,68 +1,116 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=170&section=header&text=Afiq%20Fakhri&fontSize=46&fontColor=ffffff&desc=Data%20%C2%B7%20Machine%20Learning%20%C2%B7%20Web%20Development&descSize=17&descAlignY=72" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Afiq%20Fakhri&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Information%20Systems%20%7C%20Intelligent%20Systems%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-**Final-year Information Systems (Intelligent Systems Engineering) student · UiTM Kedah**
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=60A5FA&center=true&vCenter=true&width=560&lines=Data+Analytics;Machine+Learning;Web+Development;Turning+data+into+useful+tools" alt="Data Analytics · Machine Learning · Web Development" />
 
-I turn data into useful tools. Below are the systems I have built: machine learning models, data mining projects, web apps and a hackathon project.
+<br/>
 
 <a href="https://linkedin.com/in/afiq-fakhri-bin-yusoff-739544312"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:afiqfakhri20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Location-Malaysia-4B5563?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Location-Malaysia-334155?style=for-the-badge" />
 
 </div>
 
----
+<br/>
 
-## 👋 About Me
+## About Me
+
+I build machine learning models, analyse data and develop web applications that solve real problems.
 
 - Final-year student in Intelligent Systems Engineering
 - Interested in data analytics, machine learning and AI-powered tools
 - Currently learning: agentic AI, generative AI and cloud tools
 - Available for industrial training: **15 March – 18 June 2027**
 
----
+<br/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,php,cpp,mysql&perline=8" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=vue,nodejs,express,html,css,sklearn,git,github,vscode&perline=9" />
-</p>
+<table>
+  <tr>
+    <td width="130"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js,php,cpp,mysql" /></td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; ML</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" />
+      <img src="https://img.shields.io/badge/CatBoost-F59E0B?style=flat-square" />
+      <img src="https://img.shields.io/badge/SHAP-6B21A8?style=flat-square" />
+      <img src="https://img.shields.io/badge/WEKA-6B7280?style=flat-square" />
+      <img src="https://img.shields.io/badge/RapidMiner-F97316?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vue,nodejs,express,html,css" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode" /></td>
+  </tr>
+</table>
 
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/WEKA-6B7280?style=for-the-badge" /> <img src="https://img.shields.io/badge/RapidMiner-F97316?style=for-the-badge" /> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<br/>
 
----
+## Featured Projects
 
-## 🧠 Machine Learning & Data
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Af6677/HotelSight">HotelSight</a></h3>
+      <sub>FINAL YEAR PROJECT · MACHINE LEARNING</sub>
+      <p>Predicts hotel booking cancellations from 119,208 records. Compares four models and explains each prediction with SHAP in a Streamlit dashboard.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Af6677/kenduriflow-">KenduriFlow</a></h3>
+      <sub>SDP UNIVERSITY HACKATHON 2026 · WEB APP</sub>
+      <p>Smart parking planner for home events. Predicts how many cars will come, assigns guest spaces and tracks entry and exit with QR codes.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Credit Card Churn Prediction</h3>
+      <sub>DATA MINING</sub>
+      <p>Predicts which bank customers are likely to leave, using 10,127 records. Reduced attributes from 21 to 12 with stable accuracy.</p>
+      <img src="https://img.shields.io/badge/WEKA-6B7280?style=flat-square" />
+      <img src="https://img.shields.io/badge/Random%20Forest-16A34A?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>ZUS Coffee Sentiment Analysis</h3>
+      <sub>TEXT ANALYTICS</sub>
+      <p>Classifies 5,350 app reviews by sentiment and finds key issues such as OTP delays and e-wallet checkout failures.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/RapidMiner-F97316?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>e-Klinik Panel · UniSZA</h3>
+      <sub>INTERNSHIP · FRONT-END DEVELOPMENT</sub>
+      <p>Panel clinic system for UniSZA staff. Sole developer of the user interface: registration, records, payments, invoices and receipts.</p>
+      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Quasar-1976D2?style=flat-square&logo=quasar&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**HotelSight**](https://github.com/Af6677/HotelSight) | Final year project. Predicts hotel booking cancellations from 119,208 records, compares 4 models and explains each prediction in a Streamlit dashboard. | Python, scikit-learn, XGBoost, CatBoost, SHAP, Streamlit |
-| **Credit Card Churn Prediction** | Predicts which bank customers are likely to leave, using 10,127 records. Reduced attributes from 21 to 12 with stable accuracy. | WEKA (J48, Random Forest) |
-| **ZUS Coffee Sentiment Analysis** | Classifies 5,350 app reviews by sentiment and finds key issues such as OTP delays and e-wallet checkout failures. | Python, RapidMiner |
-
----
-
-## 🏆 Hackathon
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**KenduriFlow**](https://github.com/Af6677/kenduriflow-) | Smart parking planner for home events. Predicts how many cars will come, assigns guest spaces and tracks entry and exit with QR codes. SDP University Hackathon 2026 (People track). | Node.js, Express, Socket.IO |
-
----
-
-## 💼 Internship
-
-| Project | What it does | Built with |
-|---|---|---|
-| **e-Klinik Panel (UniSZA)** | Panel clinic system for UniSZA staff. Sole developer of the user interface: registration, records, payments, invoices and receipts. | Vue.js, Quasar |
-
----
+<br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=90&section=footer" width="100%" />
+<sub>Open to internship opportunities in data analytics, machine learning and software development.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
 
 </div>
