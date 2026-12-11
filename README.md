@@ -107,16 +107,6 @@ I build machine learning models, analyse data and develop web applications that 
 
 <br/>
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Af6677&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
-
-<br/>
-
 <div align="center">
 
 <sub>Open to internship opportunities in data analytics, machine learning and software development.</sub>
